@@ -2,6 +2,8 @@ Welcome to the bootcamp2019 wiki!
 
 
 # Desafio 01. Conceitos do NodeJS
+(Descrição da atividade do próprio curso.
+
 Crie uma aplicação do zero utilizando Express.
 
 Essa aplicação será utilizada para armazenar projetos e suas tarefas.
@@ -32,3 +34,7 @@ Se eu chamar a rota POST /projects repassando { id: 1, title: 'Novo projeto' } e
 * Crie um middleware que será utilizado em todas rotas que recebem o ID do projeto nos parâmetros da URL que verifica se o projeto com aquele ID existe. Se não existir retorne um erro, caso contrário permita a requisição continuar normalmente;
 
 * Crie um middleware global chamado em todas requisições que imprime (console.log) uma contagem de quantas requisições foram feitas na aplicação até então;
+
+# Módulo 01. Ambiente e conceitos
+
+O que foi mostrado em aula.
